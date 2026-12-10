@@ -8,6 +8,8 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 APP = "消防設備士甲4 合格予測（非公式）"
+APP_ID = "6820077363"
+APP_STORE = f"https://apps.apple.com/jp/app/id{APP_ID}"
 MAIL = "appfactorycloud@gmail.com"
 UPDATED = "2026年10月6日"
 LAW_DATE = "2026年10月1日"
@@ -27,6 +29,7 @@ def page(fname: str, title: str, body: str, desc: str) -> None:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id={APP_ID}">
 <title>{title} | {APP}</title>
 <meta name="description" content="{desc}">
 <link rel="icon" href="icon.png">
@@ -64,6 +67,7 @@ def page(fname: str, title: str, body: str, desc: str) -> None:
 
 
 SUPPORT = f"""<h2>サポート</h2>
+<p class="appstore"><a class="appstore-btn" href="{APP_STORE}">App Storeでダウンロード</a></p>
 <p>「{APP}」をご利用いただきありがとうございます。法令・電気の基礎・構造/機能/工事/整備・実技の正答率を本番の出題数に当てはめて、足切り（各科目40%）・筆記60%・実技60%に届かない科目を表示し、四肢択一・○×演習・暗記カード・本番形式の模擬試験・早見表・感知器ドリルで学習できるアプリです。</p>
 
 <div class="card">
